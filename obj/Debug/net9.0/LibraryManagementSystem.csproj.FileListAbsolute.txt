@@ -1,0 +1,14 @@
+C:\LibraryManagementSystem\bin\Debug\net9.0\LibraryManagementSystem.exe
+C:\LibraryManagementSystem\bin\Debug\net9.0\LibraryManagementSystem.deps.json
+C:\LibraryManagementSystem\bin\Debug\net9.0\LibraryManagementSystem.runtimeconfig.json
+C:\LibraryManagementSystem\bin\Debug\net9.0\LibraryManagementSystem.dll
+C:\LibraryManagementSystem\bin\Debug\net9.0\LibraryManagementSystem.pdb
+C:\LibraryManagementSystem\obj\Debug\net9.0\LibraryManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\LibraryManagementSystem\obj\Debug\net9.0\LibraryManagementSystem.AssemblyInfoInputs.cache
+C:\LibraryManagementSystem\obj\Debug\net9.0\LibraryManagementSystem.AssemblyInfo.cs
+C:\LibraryManagementSystem\obj\Debug\net9.0\LibraryManagementSystem.csproj.CoreCompileInputs.cache
+C:\LibraryManagementSystem\obj\Debug\net9.0\LibraryManagementSystem.dll
+C:\LibraryManagementSystem\obj\Debug\net9.0\refint\LibraryManagementSystem.dll
+C:\LibraryManagementSystem\obj\Debug\net9.0\LibraryManagementSystem.pdb
+C:\LibraryManagementSystem\obj\Debug\net9.0\LibraryManagementSystem.genruntimeconfig.cache
+C:\LibraryManagementSystem\obj\Debug\net9.0\ref\LibraryManagementSystem.dll
